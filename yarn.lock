@@ -1366,15 +1366,15 @@
   resolved "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.12.tgz"
   integrity sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==
 
-"@gatsbyjs/parcel-namer-relative-to-cwd@^2.16.0":
-  version "2.16.0"
-  resolved "https://registry.npmjs.org/@gatsbyjs/parcel-namer-relative-to-cwd/-/parcel-namer-relative-to-cwd-2.16.0.tgz"
-  integrity sha512-E05myRVDUgUXS41wWxBOc0wPub1WAty3M6bO2vGctToXO11Lw9tci9banlSQojBB12ExsmRqNW90FxtVNTbfQA==
+"@gatsbyjs/parcel-namer-relative-to-cwd@2.16.1":
+  version "2.16.1"
+  resolved "https://registry.yarnpkg.com/@gatsbyjs/parcel-namer-relative-to-cwd/-/parcel-namer-relative-to-cwd-2.16.1.tgz#b03c90e099d1a469be14bab2a50ae10eb5b639b9"
+  integrity sha512-9JXf7mDe1N/CHNnRaQab0b/vrrNh2kS2eKb1JQ0ahINvBvjUJ0UPTMUr4gvf9jLmJo6s9dg7VeHKCp7RKUhLSA==
   dependencies:
     "@babel/runtime" "^7.20.13"
     "@parcel/namer-default" "2.8.3"
     "@parcel/plugin" "2.8.3"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
 
 "@gatsbyjs/reach-router@^2.0.1":
   version "2.0.1"
@@ -3499,12 +3499,7 @@ acorn@^7.4.0:
   resolved "https://registry.npmjs.org/acorn/-/acorn-7.4.1.tgz"
   integrity sha512-nQyp0o1/mNdbTO1PO6kHkwSrmgZ0MT/jCCpNiwbUjGoRN4dlBhqJtoQuCnEOKzgTVwg0ZWiCoQy6SxMebQVh8A==
 
-acorn@^8.0.0, acorn@^8.11.0, acorn@^8.14.0, acorn@^8.8.2:
-  version "8.14.1"
-  resolved "https://registry.npmjs.org/acorn/-/acorn-8.14.1.tgz"
-  integrity sha512-OvQ/2pUDKmgfCg++xsTX1wGxfTaszcHVcTctW4UJB4hibJx2HXxxO5UmVgyjMa+ZDsiaf5wWLXYpRWMmBI0QHg==
-
-acorn@^8.15.0:
+acorn@^8.0.0, acorn@^8.11.0, acorn@^8.14.0, acorn@^8.15.0, acorn@^8.8.2:
   version "8.19.0"
   resolved "https://registry.yarnpkg.com/acorn/-/acorn-8.19.0.tgz#6b26fd97ce1cc9dc50bdf7ad305e9f1384d4f28a"
   integrity sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==
@@ -3897,7 +3892,7 @@ axe-core@^4.10.0:
   resolved "https://registry.npmjs.org/axe-core/-/axe-core-4.10.3.tgz"
   integrity sha512-Xm7bpRXnDSX2YE2YFfBk2FnF0ep6tmG7xPh8iHee8MIcrgq762Nkce856dYtJYLkuIoYZvGfTs/PbZhideTcEg==
 
-axios@^1.20.0, axios@^1.6.4:
+axios@^1.13.5, axios@^1.20.0:
   version "1.23.0"
   resolved "https://registry.yarnpkg.com/axios/-/axios-1.23.0.tgz#7050cdbeb0e85d68621cb315f5a7eda988df9c0b"
   integrity sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==
@@ -4027,14 +4022,14 @@ babel-plugin-polyfill-regenerator@^0.6.5, babel-plugin-polyfill-regenerator@^0.6
   dependencies:
     "@babel/helper-define-polyfill-provider" "^0.6.8"
 
-babel-plugin-remove-graphql-queries@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/babel-plugin-remove-graphql-queries/-/babel-plugin-remove-graphql-queries-5.16.0.tgz"
-  integrity sha512-dYh/VoEU5pwmM0N1TbKwdBAqMqW5lYwJsttqYYVuVaZgSE/zikak4KUC3S/qCqCbh6D8/LTeM9YhZgQKU2c8tg==
+babel-plugin-remove-graphql-queries@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/babel-plugin-remove-graphql-queries/-/babel-plugin-remove-graphql-queries-5.16.1.tgz#d4685ffef6cbc46243f7199a55b78ccd73d02c23"
+  integrity sha512-WbxrK/pK20+LDT0TvgxDALL1+rgQDdM8EdxZuPsnVWm/yUsurQirOd73h9TUYVZ9phDyzvXA42b1GsttjGBR8Q==
   dependencies:
     "@babel/runtime" "^7.20.13"
     "@babel/types" "^7.20.7"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
 
 babel-plugin-styled-components@^2.4.0:
   version "2.4.0"
@@ -4122,10 +4117,10 @@ babel-preset-fbjs@^3.4.0:
     "@babel/plugin-transform-template-literals" "^7.0.0"
     babel-plugin-syntax-trailing-function-commas "^7.0.0-beta.0"
 
-babel-preset-gatsby@^3.16.0:
-  version "3.16.0"
-  resolved "https://registry.npmjs.org/babel-preset-gatsby/-/babel-preset-gatsby-3.16.0.tgz"
-  integrity sha512-ad1XZpJMG0HcX/6w7auLx7MZmxzsbWNyvk1N1KHcvVva8s0SYtp+rXKQPQX1vJxKebzDXt0JvvNZ/smeQr4TeQ==
+babel-preset-gatsby@^3.16.1:
+  version "3.16.1"
+  resolved "https://registry.yarnpkg.com/babel-preset-gatsby/-/babel-preset-gatsby-3.16.1.tgz#019ac66ccfe0910d98d3ebdc6c538c5a1aca1fcc"
+  integrity sha512-exgt7gCYdCBcUuUtVc8z/VpSf6rQAe2xIZyDtZY9+/1i3UuWWqcYG5TYTe6WZdCcC+Lrc8Liu0FsfQfkyQmccw==
   dependencies:
     "@babel/plugin-proposal-class-properties" "^7.18.6"
     "@babel/plugin-proposal-nullish-coalescing-operator" "^7.18.6"
@@ -4140,8 +4135,8 @@ babel-preset-gatsby@^3.16.0:
     babel-plugin-dynamic-import-node "^2.3.3"
     babel-plugin-macros "^3.1.0"
     babel-plugin-transform-react-remove-prop-types "^0.4.24"
-    gatsby-core-utils "^4.16.0"
-    gatsby-legacy-polyfills "^3.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-legacy-polyfills "^3.16.1"
 
 babel-preset-jest@30.5.0:
   version "30.5.0"
@@ -4742,15 +4737,15 @@ chrome-trace-event@^1.0.2:
   resolved "https://registry.npmjs.org/chrome-trace-event/-/chrome-trace-event-1.0.4.tgz"
   integrity sha512-rNjApaLzuwaOTjCiT8lSDdGN1APCiqkChLMJxJPWLunPAt5fy8xgU9/jNOchV84wfIxrA0lRQB7oCT8jrn/wrQ==
 
-ci-info@2.0.0, ci-info@^2.0.0:
+ci-info@4.4.0, ci-info@^4.1.0, ci-info@^4.2.0:
+  version "4.4.0"
+  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.4.0.tgz#7d54eff9f54b45b62401c26032696eb59c8bd18c"
+  integrity sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg==
+
+ci-info@^2.0.0:
   version "2.0.0"
   resolved "https://registry.npmjs.org/ci-info/-/ci-info-2.0.0.tgz"
   integrity sha512-5tK7EtrZ0N+OLFMthtqOj4fI2Jeb88C4CAZPu25LDVUgXJ0A3Js4PMGqrn0JU1W0Mh1/Z8wZzYPxqUrXeBboCQ==
-
-ci-info@^4.1.0, ci-info@^4.2.0:
-  version "4.2.0"
-  resolved "https://registry.npmjs.org/ci-info/-/ci-info-4.2.0.tgz"
-  integrity sha512-cYY9mypksY8NRqgDB1XD1RiJL338v/551niynFTGkZOO2LHuB2OmOYxDIe/ttN9AHwrqdum1360G3ald0W9kCg==
 
 cjs-module-lexer@^2.2.0:
   version "2.3.0"
@@ -4797,15 +4792,6 @@ cli-width@^3.0.0:
   version "3.0.0"
   resolved "https://registry.npmjs.org/cli-width/-/cli-width-3.0.0.tgz"
   integrity sha512-FxqpkPPwu1HjuN93Omfm4h8uIanXofW0RxVEW3k5RKx+mJJYSthzNhp32Kzxxy3YAEZ/Dc/EWN1vZRY0+kOhbw==
-
-clipboardy@^4.0.0:
-  version "4.0.0"
-  resolved "https://registry.npmjs.org/clipboardy/-/clipboardy-4.0.0.tgz"
-  integrity sha512-5mOlNS0mhX0707P2I0aZ2V/cmHUEO/fL7VFLqszkhUsxt7RwnmrInf/eEQKlf5GzvYeHIjT+Ov1HRfNmymlG0w==
-  dependencies:
-    execa "^8.0.1"
-    is-wsl "^3.1.0"
-    is64bit "^2.0.0"
 
 cliui@^6.0.0:
   version "6.0.0"
@@ -5145,10 +5131,10 @@ cosmiconfig@^7.0.0:
     path-type "^4.0.0"
     yaml "^1.10.0"
 
-create-gatsby@^3.16.0:
-  version "3.16.0"
-  resolved "https://registry.npmjs.org/create-gatsby/-/create-gatsby-3.16.0.tgz"
-  integrity sha512-F2gzKq1Pl3wFzHOIZdA2XEiynt0sPxnq0ccwzbz4YFZxGf5vLG16ijTvnmZjJzm/LSSP+szedX5cA0c6a+mnjg==
+create-gatsby@^3.16.1:
+  version "3.16.1"
+  resolved "https://registry.yarnpkg.com/create-gatsby/-/create-gatsby-3.16.1.tgz#cdd453ef29d42469f38704fdbfef73948f474501"
+  integrity sha512-s3nOyKRP4OZAroPy41WsntbvuQbEvMX0q+pV6v91i/DaOjSM5dH/mP1ZHqCtzE0o/Ie2tTjG8AiMX5eyFO0nkw==
   dependencies:
     "@babel/runtime" "^7.20.13"
 
@@ -5212,7 +5198,7 @@ css-minimizer-webpack-plugin@^2.0.0:
     serialize-javascript "^5.0.1"
     source-map "^0.6.1"
 
-css-select@^4.1.3, css-select@^4.2.1:
+css-select@^4.1.3:
   version "4.3.0"
   resolved "https://registry.npmjs.org/css-select/-/css-select-4.3.0.tgz"
   integrity sha512-wPpOYtnsVontu2mODhA19JrqWxNsfdatRKd64kmpRbQgh1KtItko5sTnEpPdpSaJszTOhEMlF/RPz28qj4HqhQ==
@@ -5340,10 +5326,10 @@ csstype@3.2.3, csstype@^3.0.2, csstype@^3.2.2:
   resolved "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz"
   integrity sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==
 
-cypress@^16.6.0:
-  version "16.6.0"
-  resolved "https://registry.yarnpkg.com/cypress/-/cypress-16.6.0.tgz#2e19720c7ef5597f8de1e291f1c1d63d9ad28267"
-  integrity sha512-a/abeiS3Knz+V7WJU7pXGfgBoQTOP2T2Syq0y5pFStHZ7a92ojE0xw9v1L8fXCnUuPEsv+Hb300HRDPjizDKXw==
+cypress@^16.7.0:
+  version "16.7.0"
+  resolved "https://registry.yarnpkg.com/cypress/-/cypress-16.7.0.tgz#aa1a65b4c57a85c42fd53f5b30728a9f7df6b5a2"
+  integrity sha512-GB/Zt4xxoQgnM5ha0nKusIQe8wZavYBY/KWxpaqiqP9TR5z/QcfgyTf4Vi6JXBdxy0Awhp4rciqPIlNdI0M+Dg==
   dependencies:
     "@cypress/request" "^4.0.0"
     "@cypress/xvfb" "^1.2.4"
@@ -6559,21 +6545,6 @@ execa@5.1.1, execa@^5.1.1:
     signal-exit "^3.0.3"
     strip-final-newline "^2.0.0"
 
-execa@^8.0.1:
-  version "8.0.1"
-  resolved "https://registry.npmjs.org/execa/-/execa-8.0.1.tgz"
-  integrity sha512-VyhnebXciFV2DESc+p6B+y0LjSm0krU4OgJN44qFAhBY0TJ+1V61tYD2+wHusZ6F9n5K+vl8k0sTy7PEfV4qpg==
-  dependencies:
-    cross-spawn "^7.0.3"
-    get-stream "^8.0.1"
-    human-signals "^5.0.0"
-    is-stream "^3.0.0"
-    merge-stream "^2.0.0"
-    npm-run-path "^5.1.0"
-    onetime "^6.0.0"
-    signal-exit "^4.1.0"
-    strip-final-newline "^3.0.0"
-
 executable@^4.1.1:
   version "4.1.1"
   resolved "https://registry.npmjs.org/executable/-/executable-4.1.1.tgz"
@@ -7053,10 +7024,10 @@ functions-have-names@^1.2.3:
   resolved "https://registry.npmjs.org/functions-have-names/-/functions-have-names-1.2.3.tgz"
   integrity sha512-xckBUXyTIqT97tq2x2AMb+g163b5JFysYk0x4qxNFwbfQkmNZoiRHb6sPzI9/QV33WeuvVYBUIiD4NzNIyqaRQ==
 
-gatsby-cli@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-cli/-/gatsby-cli-5.16.0.tgz"
-  integrity sha512-O+2ouCR0Yex04AllxPMIWxlwcj2GiGsvK8sC6AfVL092j0rQJAfwEEBhgVNhFrniPnEanaADRKbgjj2k6vPaBw==
+gatsby-cli@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-cli/-/gatsby-cli-5.16.1.tgz#fefbacbc14cc82fbed4360c3884a4a71eb651566"
+  integrity sha512-QsBwqdSespIZ0p4wT6N1TuyO0XRN52Kf6EszWnXY2w9uJRdwL1zVVoC+f03N31HSvZcMw3o8rnqm3xxjGrlwAA==
   dependencies:
     "@babel/code-frame" "^7.18.6"
     "@babel/core" "^7.20.12"
@@ -7071,15 +7042,14 @@ gatsby-cli@^5.16.0:
     better-opn "^2.1.1"
     boxen "^5.1.2"
     chalk "^4.1.2"
-    clipboardy "^4.0.0"
     common-tags "^1.8.2"
     convert-hrtime "^3.0.0"
-    create-gatsby "^3.16.0"
+    create-gatsby "^3.16.1"
     envinfo "^7.10.0"
     execa "^5.1.1"
     fs-exists-cached "^1.0.0"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
     hosted-git-info "^3.0.8"
     is-valid-path "^0.1.1"
     joi "^17.9.2"
@@ -7095,17 +7065,18 @@ gatsby-cli@^5.16.0:
     signal-exit "^3.0.7"
     stack-trace "^0.0.10"
     strip-ansi "^6.0.1"
+    tinyclip "^0.1.12"
     yargs "^15.4.1"
     yoga-layout-prebuilt "^1.10.0"
     yurnalist "^2.1.0"
 
-gatsby-core-utils@^4.16.0:
-  version "4.16.0"
-  resolved "https://registry.npmjs.org/gatsby-core-utils/-/gatsby-core-utils-4.16.0.tgz"
-  integrity sha512-QCZ9BmQp3YyYxH0Wf4bofayL3vJnayqSvsBUAhKXGh/Os0fn1KMNyAjPLnW+zrGFQaK05Vjdlp99I/Wnc3M33A==
+gatsby-core-utils@^4.16.1:
+  version "4.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-core-utils/-/gatsby-core-utils-4.16.1.tgz#93bdf1a45b2bbadfff3ac9cb95eb0f9510c479af"
+  integrity sha512-jUGT0x4T6Q05hBKsvfdGh/Oam9l1n3WWKfRIla3xXvMYe2ydQeAi7+aV9TZivzil/QHR/5fkoECG9wAW9Xo/fg==
   dependencies:
     "@babel/runtime" "^7.20.13"
-    ci-info "2.0.0"
+    ci-info "4.4.0"
     configstore "^5.0.1"
     fastq "^1.15.0"
     file-type "^16.5.4"
@@ -7121,48 +7092,48 @@ gatsby-core-utils@^4.16.0:
     tmp "^0.2.1"
     xdg-basedir "^4.0.0"
 
-gatsby-graphiql-explorer@^3.16.0:
-  version "3.16.0"
-  resolved "https://registry.npmjs.org/gatsby-graphiql-explorer/-/gatsby-graphiql-explorer-3.16.0.tgz"
-  integrity sha512-IvfQHhProBviKMac1Tpcihm/f4DjNp5NvgVouPu7XFtSnMVi7oS0Rp5r70kitldNTzzwtQLE3yJmMPUdN6lsLg==
+gatsby-graphiql-explorer@^3.16.1:
+  version "3.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-graphiql-explorer/-/gatsby-graphiql-explorer-3.16.1.tgz#d46ab9e54a8c2ea7c8545bc3fba5c8130e0fece3"
+  integrity sha512-p7YxqWVbY/TvuPixah3X2O4gQvJ6R1u/cHRPyIMpGWqnbNszTxudqo7WslL6FMBzoWcHfjQUjiGlec0cnYAciQ==
 
-gatsby-legacy-polyfills@^3.16.0:
-  version "3.16.0"
-  resolved "https://registry.npmjs.org/gatsby-legacy-polyfills/-/gatsby-legacy-polyfills-3.16.0.tgz"
-  integrity sha512-wFs1UdLe2MyViJ1yGz3kcnipU418hcVmME/88Yx/M4HMO7ollKc+kvoVrzRYwXxdjGb9a7HyAM9Tr0p22mHS/Q==
+gatsby-legacy-polyfills@^3.16.1:
+  version "3.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-legacy-polyfills/-/gatsby-legacy-polyfills-3.16.1.tgz#9a2057eca5881d514256f62077a36a402c226f26"
+  integrity sha512-5UULk7QSq+HVZkkR2aPZPjz+TezmuRARhqhNV8n97Twt/mLiTgg6wYTD7MlFhKVYVoyREK5z1S0bcFZHWNkb5A==
   dependencies:
     "@babel/runtime" "^7.20.13"
     core-js-compat "3.31.0"
 
-gatsby-link@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-link/-/gatsby-link-5.16.0.tgz"
-  integrity sha512-1drjKlnH9Si54npVsAnT46uW7fM7xT1ISgxzMZenhoSfAZYE0ZVqu9BbOJnj784YYLVo9t7YLzQrzP8VMHBFqQ==
+gatsby-link@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-link/-/gatsby-link-5.16.1.tgz#58d5f3dd67310bd08b4e352dc60bdc81000b95b1"
+  integrity sha512-Wi+5Kk72eBKFut2kGOclO/PAhUvwL63TRhFzN7ddutm3DcaiZi1iaUN9ApTl00NLHh0fEN+8GEbDkzf3zfiLFw==
   dependencies:
     "@types/reach__router" "^1.3.10"
-    gatsby-page-utils "^3.16.0"
+    gatsby-page-utils "^3.16.1"
     prop-types "^15.8.1"
 
-gatsby-page-utils@^3.16.0:
-  version "3.16.0"
-  resolved "https://registry.npmjs.org/gatsby-page-utils/-/gatsby-page-utils-3.16.0.tgz"
-  integrity sha512-dZvHyhb9XvqeRlU0dzeeGHhgKVjMfStzWsPCQzSIf3A98U2LbBvAClJZhdFhLoNcYtLTo5hq8518G2+DlNVe6w==
+gatsby-page-utils@^3.16.1:
+  version "3.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-page-utils/-/gatsby-page-utils-3.16.1.tgz#f5fed58c14c4e31c3524c649c77a63123c43f529"
+  integrity sha512-LD8TINLe0hHPDLhe3T3XyeyaCSEhtgPo6o7PH8k8DVZ9fBVHjMYsro7Hl4ROc4cmUC4gT0OCiANqd1x5CQ7mzA==
   dependencies:
     "@babel/runtime" "^7.20.13"
     bluebird "^3.7.2"
     chokidar "^3.6.0"
     fs-exists-cached "^1.0.0"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
     glob "^7.2.3"
     lodash "^4.17.21"
     micromatch "^4.0.5"
 
-gatsby-parcel-config@1.16.0:
-  version "1.16.0"
-  resolved "https://registry.npmjs.org/gatsby-parcel-config/-/gatsby-parcel-config-1.16.0.tgz"
-  integrity sha512-hc9usoJm/Tr/hS66gxl/gMIJxp+Z9W+YvtiEab3VlZJYaIgK/XysH7p65C/CMAL0qgMnIr8Imwsz+63+MkN/Kg==
+gatsby-parcel-config@1.16.1:
+  version "1.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-parcel-config/-/gatsby-parcel-config-1.16.1.tgz#7ab4e20947c481dadf46ed1594d0ada8c2d3f974"
+  integrity sha512-Dh7UkkHIos2tSugT1bRwE3TfTP32TlxSw0tmZq8YG00TuN1SCuJER5oYaVpetMyZeeBI0Qh8GjnZv8y0N3QtLw==
   dependencies:
-    "@gatsbyjs/parcel-namer-relative-to-cwd" "^2.16.0"
+    "@gatsbyjs/parcel-namer-relative-to-cwd" "2.16.1"
     "@parcel/bundler-default" "2.8.3"
     "@parcel/compressor-raw" "2.8.3"
     "@parcel/namer-default" "2.8.3"
@@ -7175,41 +7146,41 @@ gatsby-parcel-config@1.16.0:
     "@parcel/transformer-js" "2.8.3"
     "@parcel/transformer-json" "2.8.3"
 
-gatsby-plugin-image@^3.16.0:
-  version "3.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-image/-/gatsby-plugin-image-3.16.0.tgz"
-  integrity sha512-1RCXMce7iHr7XwilgffkOPXdcdRbb6AyRCRRW4xUJLBQnwcDpthiznNh/iBy1ZAa5ssDCh6K71KTB7dkuarojw==
+gatsby-plugin-image@^3.16.1:
+  version "3.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-image/-/gatsby-plugin-image-3.16.1.tgz#3e4c463762e696d85783f039b53579f1d854d6e9"
+  integrity sha512-gasWlEuJbEU7+h/jdMrs6AHhDazoG2xv1/Gg0NIjBXkFIaFoyA2CvID6VDa6e5MdVXMds9Um+6wcqbhk35LlFA==
   dependencies:
     "@babel/code-frame" "^7.18.6"
     "@babel/parser" "^7.20.13"
     "@babel/runtime" "^7.20.13"
     "@babel/traverse" "^7.20.13"
     babel-jsx-utils "^1.1.0"
-    babel-plugin-remove-graphql-queries "^5.16.0"
+    babel-plugin-remove-graphql-queries "^5.16.1"
     camelcase "^6.3.0"
     chokidar "^3.6.0"
     common-tags "^1.8.2"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     objectFitPolyfill "^2.3.5"
     prop-types "^15.8.1"
 
-gatsby-plugin-manifest@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-manifest/-/gatsby-plugin-manifest-5.16.0.tgz"
-  integrity sha512-2lGnuA0Vg09yOKJIF2edTkXmtUhXNupWFDV2OIk2j2dP52P0Ezg4pLYYtM4UdtGpgqirMvwHRhgVxH/LElKHUg==
+gatsby-plugin-manifest@^5.17.0:
+  version "5.17.0"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-manifest/-/gatsby-plugin-manifest-5.17.0.tgz#b3e2f2fc5acbf7301e637c6c2507d5b4434b335a"
+  integrity sha512-Yyzq3ZFibXqcXs/zIRPwgO18pwMc83PnZN5h9vx2EDSp8kXi5R0ggWH9bNRU6Fv4+F8m8M4tTs4M46hUwzOzMg==
   dependencies:
     "@babel/runtime" "^7.20.13"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     semver "^7.5.3"
     sharp "^0.32.6"
 
-gatsby-plugin-mdx@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-mdx/-/gatsby-plugin-mdx-5.16.0.tgz"
-  integrity sha512-+FkKTnD+n9NDjDBbtkv/egYc1nMRX2sow7xhh5W8vikF6GoEZ6BT7/KX/m6fx2+F7CtgPcpSjhw4/R6YHR+q2w==
+gatsby-plugin-mdx@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-mdx/-/gatsby-plugin-mdx-5.16.1.tgz#4b92e1eb9f5b42110f9aa1184b80be7b1031adfc"
+  integrity sha512-XDmasyo3uJdGl8bSQbi/gi2OdMjl7dGIfaJFwPHhcbXY0eHlQJsVnFINkvSAfIMq4SuJM5jU/YhT9JRVRW0OMg==
   dependencies:
     "@mdx-js/mdx" "^2.3.0"
     acorn "^8.8.2"
@@ -7218,8 +7189,8 @@ gatsby-plugin-mdx@^5.16.0:
     deepmerge "^4.3.1"
     estree-util-build-jsx "^2.2.2"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     gray-matter "^4.0.3"
     mdast-util-mdx "^2.0.1"
     mdast-util-to-hast "^10.2.0"
@@ -7231,23 +7202,23 @@ gatsby-plugin-mdx@^5.16.0:
     unist-util-visit "^4.1.2"
     vfile "^5.3.7"
 
-gatsby-plugin-offline@^6.16.0:
-  version "6.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-offline/-/gatsby-plugin-offline-6.16.0.tgz"
-  integrity sha512-sJTkDrRHL/zmds0VGpFylXk4bnYW/IiWxYVPNwHpMhFWfny8TmR8hQ6Z8iC3C2ba6+Q+UsO1Sw5lom4fklDIyg==
+gatsby-plugin-offline@^6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-offline/-/gatsby-plugin-offline-6.16.1.tgz#2fed2fcbdec0df877ad3edb0da95bd14cfd01546"
+  integrity sha512-Ta0sv8XfPYwasqfnQX400eh5Ei9ok1PvZLPudcAhZcCRGaobw0GWp9pAsuujIKUDPR0UlOPrVyM4qcVtcVrzyQ==
   dependencies:
     "@babel/runtime" "^7.20.13"
     cheerio "1.0.0-rc.12"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
     glob "^7.2.3"
     idb-keyval "^3.2.0"
     lodash "^4.17.21"
     workbox-build "^4.3.1"
 
-gatsby-plugin-page-creator@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-page-creator/-/gatsby-plugin-page-creator-5.16.0.tgz"
-  integrity sha512-SkKb7X/8A+C1bhhw/tEDPSTr8AcsTc526OisIu8fHlxLKUQ2jY7ppsvY2PimwtSCdX6euNdDafWWlfpy5XSSFA==
+gatsby-plugin-page-creator@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-page-creator/-/gatsby-plugin-page-creator-5.16.1.tgz#675c110eb6c94dd7c3aec6d1db28565af94ef3af"
+  integrity sha512-560fWdflq4178wozkA8xBSDhpT1NPWuChanUeFCH3PoRVLL+vq8k9McbsroicXaCzGTf/dmcyJciepcKwDAuIg==
   dependencies:
     "@babel/runtime" "^7.20.13"
     "@babel/traverse" "^7.20.13"
@@ -7255,9 +7226,9 @@ gatsby-plugin-page-creator@^5.16.0:
     chokidar "^3.6.0"
     fs-exists-cached "^1.0.0"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-page-utils "^3.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-page-utils "^3.16.1"
+    gatsby-plugin-utils "^4.16.1"
     globby "^11.1.0"
     lodash "^4.17.21"
 
@@ -7270,17 +7241,17 @@ gatsby-plugin-playground@^1.0.6:
     graphql-playground-middleware-express "^1.7.8"
     lodash "^4.17.10"
 
-gatsby-plugin-react-helmet@^6.16.0:
-  version "6.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-react-helmet/-/gatsby-plugin-react-helmet-6.16.0.tgz"
-  integrity sha512-0iXshdRoPaeJ8xCTsBYTT6G7Txp9PcXDgotbzigdVGY6bXvFUSbEMFSVub7xtNKPX4LYnZkQxsjcOu0MXVFLuA==
+gatsby-plugin-react-helmet@^6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-react-helmet/-/gatsby-plugin-react-helmet-6.16.1.tgz#9709f418859751166dece61ba1848a4b21941bbb"
+  integrity sha512-HGDYtKadMtnCPHxd0YGVX6DEFVQPrddYgO0jIPPbV5YP7i9XSw7N/Z5Tm8LzmKiJB7mZHhp4ZDSQwwvhX/+NIQ==
   dependencies:
     "@babel/runtime" "^7.20.13"
 
-gatsby-plugin-sharp@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-sharp/-/gatsby-plugin-sharp-5.16.0.tgz"
-  integrity sha512-MYcvpSKM39iVvagjqxCQCYEbhwv4Ql6REp93qFRxARCaDJ50tRSLvAz/i9iI4oZs0He+3AANYN2SK/GxqwV4eQ==
+gatsby-plugin-sharp@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-sharp/-/gatsby-plugin-sharp-5.16.1.tgz#deb5bd01745eb5c295bb38a8bfaa1ed068c91642"
+  integrity sha512-p5O2V4TYCT7+lTvVHbB74F82Bm51po/AEVx1Zz7+GBD5b/Qprf/gNJlR28p3i+FCyaoFEsDA0/klvU6s7FBYpA==
   dependencies:
     "@babel/runtime" "^7.20.13"
     async "^3.2.5"
@@ -7288,24 +7259,24 @@ gatsby-plugin-sharp@^5.16.0:
     debug "^4.3.4"
     filenamify "^4.3.0"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     lodash "^4.17.21"
     probe-image-size "^7.2.3"
     semver "^7.5.3"
     sharp "^0.32.6"
 
-gatsby-plugin-styled-components@^6.16.0:
-  version "6.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-styled-components/-/gatsby-plugin-styled-components-6.16.0.tgz"
-  integrity sha512-9OSmKbr4rlcklVejqG+UVsmvsJJAi8tD1x/8hVN+b4zrCzKmFJWw5MiHDI4rDsxm26T6GxN4SSqOWH/UCro1bg==
+gatsby-plugin-styled-components@^6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-styled-components/-/gatsby-plugin-styled-components-6.16.1.tgz#e3ca695491bf4998d1dbcc3a50c988eb20628895"
+  integrity sha512-4fIyP8eCnmIQiRi/096/XK08dvsJOMtMc/OVKzPEqjRK6U4PrXpf0R1Jrs8uClr24ioPjUDBRkpj8I65HuLNTw==
   dependencies:
     "@babel/runtime" "^7.20.13"
 
-gatsby-plugin-typescript@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-typescript/-/gatsby-plugin-typescript-5.16.0.tgz"
-  integrity sha512-+eE2mfmNU+AxnSCBIFU1oJIETMpfvAsBywFDPwtwDLlNl7GyQnvv0kz2OvR+jG8kjlUwBrR+71LJCg8Ydc5CSw==
+gatsby-plugin-typescript@^5.16.0, gatsby-plugin-typescript@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-typescript/-/gatsby-plugin-typescript-5.16.1.tgz#a1f6e6031adb7906a81cd9d556635e41b69b9bf2"
+  integrity sha512-ayS9J0mokvRbeZm/UnY+sjxTOjZhd7EwjA1gaCEytZ2GTA4mVKhBXV6csMiApbmaVzeBQPUs9PyE8qQHDw7uEQ==
   dependencies:
     "@babel/core" "^7.20.12"
     "@babel/plugin-proposal-nullish-coalescing-operator" "^7.18.6"
@@ -7313,40 +7284,40 @@ gatsby-plugin-typescript@^5.16.0:
     "@babel/plugin-proposal-optional-chaining" "^7.20.7"
     "@babel/preset-typescript" "^7.18.6"
     "@babel/runtime" "^7.20.13"
-    babel-plugin-remove-graphql-queries "^5.16.0"
+    babel-plugin-remove-graphql-queries "^5.16.1"
 
-gatsby-plugin-utils@^4.16.0:
-  version "4.16.0"
-  resolved "https://registry.npmjs.org/gatsby-plugin-utils/-/gatsby-plugin-utils-4.16.0.tgz"
-  integrity sha512-5a2ui0XQBNP8vln/UyfaGBYrVpZ0oeK3fY6LjL2zx9H6wVcO5HLdjmU9yDUwQJygi2GtYW7VGQVKHfBGXMHI6A==
+gatsby-plugin-utils@^4.16.1:
+  version "4.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-utils/-/gatsby-plugin-utils-4.16.1.tgz#6704a4aa3a114700e2cdc0edcb7da65f3af0380a"
+  integrity sha512-hiX5AW8LJqsTr18Xi5EnArGhtQIxgy+zZ4EhcmMu/CHyCC3viHBcoIPHKMdWK1pCakxoORBSbDv6kQT6j0UWuw==
   dependencies:
     "@babel/runtime" "^7.20.13"
     fastq "^1.16.0"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-sharp "^1.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-sharp "^1.16.1"
     graphql-compose "^9.0.10"
     import-from "^4.0.0"
     joi "^17.11.0"
     mime "^3.0.0"
 
-gatsby-react-router-scroll@^6.16.0:
-  version "6.16.0"
-  resolved "https://registry.npmjs.org/gatsby-react-router-scroll/-/gatsby-react-router-scroll-6.16.0.tgz"
-  integrity sha512-VtbO98hc73gUyri1wRSQWGT/ENkrvVrlryKA3Xic2rFxcmup4gz2ZWR0zQ8EWJb3Nw/k9toGPd5FnXG3Fp7DuA==
+gatsby-react-router-scroll@^6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-react-router-scroll/-/gatsby-react-router-scroll-6.16.1.tgz#f312b159e978c6358ee9c978a62829447da8a434"
+  integrity sha512-HR/ragkLkgCQMF+nBd13IHsnbe47PChgAouqZS+Ryl748ISHqN2q/NkryXooFzaFyh+BT7ceFopFqL2DotTczQ==
   dependencies:
     "@babel/runtime" "^7.20.13"
     prop-types "^15.8.1"
 
-gatsby-remark-images@^7.16.0:
-  version "7.16.0"
-  resolved "https://registry.npmjs.org/gatsby-remark-images/-/gatsby-remark-images-7.16.0.tgz"
-  integrity sha512-8BYxFLU4koQrA0SrGwOHpdrh19vsoRYHxDb7o9ISVQU8d+CIc+fatoKkImvrxeMzx22th+ubw0oXvUNZooUeaQ==
+gatsby-remark-images@^7.16.1:
+  version "7.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-remark-images/-/gatsby-remark-images-7.16.1.tgz#fb397fd83f4c507e9f84800372a330333dfb553e"
+  integrity sha512-WXJjZ0OG5gmZDWOvz/yQopEB6aSpkm8wCZZsNmOipuxAcdEWaW5CnTSBuWTAd7v9QxkqtPGGg4QBeSaRgaaMJQ==
   dependencies:
     "@babel/runtime" "^7.20.13"
     chalk "^4.1.2"
     cheerio "1.0.0-rc.12"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
     is-relative-url "^3.0.0"
     lodash "^4.17.21"
     mdast-util-definitions "^4.0.0"
@@ -7354,61 +7325,61 @@ gatsby-remark-images@^7.16.0:
     unist-util-select "^3.0.4"
     unist-util-visit-parents "^3.1.1"
 
-gatsby-script@^2.16.0:
-  version "2.16.0"
-  resolved "https://registry.npmjs.org/gatsby-script/-/gatsby-script-2.16.0.tgz"
-  integrity sha512-NvHn87O+/pFszK75FSR5Na00V36+ZrZH4CTaWa8iosqH/oIyH5RXrpEajGkz4tg5SG/oH/KFNcsCFWOSo8rGlg==
+gatsby-script@^2.16.1:
+  version "2.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-script/-/gatsby-script-2.16.1.tgz#7a8cdf3e344fe72011c7ae111564518ea352abe9"
+  integrity sha512-7OKTeevO2FSmL6oSXuIuyzTfYuO19g/7RneM59cFwPLeKGjmH/fYKgKTOLdwlSMPfttpzsi595nYQTcVCb29jw==
 
-gatsby-sharp@^1.16.0:
-  version "1.16.0"
-  resolved "https://registry.npmjs.org/gatsby-sharp/-/gatsby-sharp-1.16.0.tgz"
-  integrity sha512-Xh2MwKtr9UYQnhlv5xpLXADRG6j/9dPgTLf010jNKQmvPsETkwZ3TZwnOpIgbGYJjg50rYzSCQ9RAuYXlqLmMA==
+gatsby-sharp@^1.16.1:
+  version "1.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-sharp/-/gatsby-sharp-1.16.1.tgz#ecae0a5c20bba20bf3206e4a61cdd0e3caa6c01e"
+  integrity sha512-T3XoZQN3txYYzKVb/cHcyZtkSb4Rk1nzJ0yApAmDVlEeYhvTMJYIKEDMOhij4oQhMr/Ldx9uRUSHpB4KvAIGxw==
   dependencies:
     sharp "^0.32.6"
 
-gatsby-source-filesystem@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-source-filesystem/-/gatsby-source-filesystem-5.16.0.tgz"
-  integrity sha512-z64lyDaonLpD1fHV8s9MYVBz2z6Mv3jwEntwt/KA4QKPJsH/qD1eKZ0OBSilGqEadzLw7EcgTGkTXBAz1gd8fg==
+gatsby-source-filesystem@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-source-filesystem/-/gatsby-source-filesystem-5.16.1.tgz#6debe30cd08baa295189e36ff4b14f37316758ee"
+  integrity sha512-lFUZ/8zv2eiC3yRtYe0/60y5AXAX/qlGmp5oxSythh16O0drVXsd98L8DDljh73HrwEMXsTlQfjbjLBpERZBng==
   dependencies:
     "@babel/runtime" "^7.20.13"
     chokidar "^3.6.0"
     file-type "^16.5.4"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
     mime "^3.0.0"
     pretty-bytes "^5.6.0"
     valid-url "^1.0.9"
     xstate "^4.38.0"
 
-gatsby-transformer-sharp@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.npmjs.org/gatsby-transformer-sharp/-/gatsby-transformer-sharp-5.16.0.tgz"
-  integrity sha512-nRmA4JYfMjMP44T76HU8P56g2LnmdnN5LCLW0uJQBsbDKMCMnzxGyvNu3UPEqpQ+kfW9P6MVmDR50JAJezH9og==
+gatsby-transformer-sharp@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-transformer-sharp/-/gatsby-transformer-sharp-5.16.1.tgz#299d90a0e7b266a76b25d9b0cd08f0cc1249a610"
+  integrity sha512-32JrikDoiW88bJ9hd5sWX7C3DauS3/uyvUPU+aiE1baSNFXV/Yo+psdIDpDX7XbWzIpcNnR7vSpnz2EfNqKlyg==
   dependencies:
     "@babel/runtime" "^7.20.13"
     bluebird "^3.7.2"
     common-tags "^1.8.2"
     fs-extra "^11.2.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-plugin-utils "^4.16.1"
     probe-image-size "^7.2.3"
     semver "^7.5.3"
     sharp "^0.32.6"
 
-gatsby-worker@^2.16.0:
-  version "2.16.0"
-  resolved "https://registry.npmjs.org/gatsby-worker/-/gatsby-worker-2.16.0.tgz"
-  integrity sha512-1C36ZFvhN3rX/HkO3H4hT3NMoFeaEPNjhK7rPrGU9IX3+Vm+/ry1LyYMziC3wKEeeWHNmCs2NFCBZYoBw1SzJQ==
+gatsby-worker@^2.16.1:
+  version "2.16.2"
+  resolved "https://registry.yarnpkg.com/gatsby-worker/-/gatsby-worker-2.16.2.tgz#e5f93dc0c97e4ba794675a56be53b7338aa85437"
+  integrity sha512-uf8zTpXsyXpQe1FdSZwivZKY81J9Uo0WkrscYWv3VEjoT3eDQOZQ8gFnXEoJECTWHXZHx5X6jrC0ZxLY8D15yQ==
   dependencies:
     "@babel/core" "^7.20.12"
     "@babel/runtime" "^7.20.13"
     fs-extra "^11.2.0"
     signal-exit "^3.0.7"
 
-gatsby@5.16.1:
-  version "5.16.1"
-  resolved "https://registry.npmjs.org/gatsby/-/gatsby-5.16.1.tgz"
-  integrity sha512-SwwQQBM2F9ze7jI2tlZzw1spppL036x8TQ9+/0MaRlGlc7qVaUYm1jUvaH4Nge0ck4tS9VFwB0MROBxlNed+WQ==
+gatsby@5.16.2:
+  version "5.16.2"
+  resolved "https://registry.yarnpkg.com/gatsby/-/gatsby-5.16.2.tgz#790293afe7fdbdc2b194623fdd2c7830bc462f5f"
+  integrity sha512-8+1Hpz9OFsaR9gXpBr3EhpPpiGKuhbCmb4NZnUpgQjt/cqfD1xckfs41PB+beKdpHLO0jm5UEPkTAk0q45rjaQ==
   dependencies:
     "@babel/code-frame" "^7.18.6"
     "@babel/core" "^7.20.12"
@@ -7444,13 +7415,13 @@ gatsby@5.16.1:
     address "1.2.2"
     anser "^2.1.1"
     autoprefixer "^10.4.14"
-    axios "^1.6.4"
+    axios "^1.13.5"
     babel-jsx-utils "^1.1.0"
     babel-loader "^8.3.0"
     babel-plugin-add-module-exports "^1.0.4"
     babel-plugin-dynamic-import-node "^2.3.3"
-    babel-plugin-remove-graphql-queries "^5.16.0"
-    babel-preset-gatsby "^3.16.0"
+    babel-plugin-remove-graphql-queries "^5.16.1"
+    babel-preset-gatsby "^3.16.1"
     better-opn "^2.1.1"
     bluebird "^3.7.2"
     body-parser "^2.2.2"
@@ -7491,19 +7462,19 @@ gatsby@5.16.1:
     find-cache-dir "^3.3.2"
     fs-exists-cached "1.0.0"
     fs-extra "^11.2.0"
-    gatsby-cli "^5.16.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-graphiql-explorer "^3.16.0"
-    gatsby-legacy-polyfills "^3.16.0"
-    gatsby-link "^5.16.0"
-    gatsby-page-utils "^3.16.0"
-    gatsby-parcel-config "1.16.0"
-    gatsby-plugin-page-creator "^5.16.0"
-    gatsby-plugin-typescript "^5.16.0"
-    gatsby-plugin-utils "^4.16.0"
-    gatsby-react-router-scroll "^6.16.0"
-    gatsby-script "^2.16.0"
-    gatsby-worker "^2.16.0"
+    gatsby-cli "^5.16.1"
+    gatsby-core-utils "^4.16.1"
+    gatsby-graphiql-explorer "^3.16.1"
+    gatsby-legacy-polyfills "^3.16.1"
+    gatsby-link "^5.16.1"
+    gatsby-page-utils "^3.16.1"
+    gatsby-parcel-config "1.16.1"
+    gatsby-plugin-page-creator "^5.16.1"
+    gatsby-plugin-typescript "^5.16.1"
+    gatsby-plugin-utils "^4.16.1"
+    gatsby-react-router-scroll "^6.16.1"
+    gatsby-script "^2.16.1"
+    gatsby-worker "^2.16.1"
     glob "^7.2.3"
     globby "^11.1.0"
     got "^11.8.6"
@@ -7512,13 +7483,11 @@ gatsby@5.16.1:
     graphql-http "^1.19.0"
     graphql-tag "^2.12.6"
     hasha "^5.2.2"
-    invariant "^2.2.4"
     is-relative "^1.0.0"
     is-relative-url "^3.0.0"
     joi "^17.9.2"
     json-loader "^0.5.7"
     latest-version "^7.0.0"
-    linkfs "^2.1.0"
     lmdb "2.5.3"
     lodash "^4.17.21"
     meant "^1.0.3"
@@ -7530,7 +7499,7 @@ gatsby@5.16.1:
     moment "^2.29.4"
     multer "^2.0.1"
     node-fetch "^2.6.11"
-    node-html-parser "^5.4.2"
+    node-html-parser "^7.1.0"
     normalize-path "^3.0.0"
     null-loader "^4.0.1"
     opentracing "^0.14.7"
@@ -7556,14 +7525,15 @@ gatsby@5.16.1:
     shallow-compare "^1.2.2"
     signal-exit "^3.0.7"
     slugify "^1.6.6"
-    socket.io "^4.8.1"
-    socket.io-client "^4.8.1"
+    socket.io "^4.8.3"
+    socket.io-client "^4.8.3"
     stack-trace "^0.0.10"
     string-similarity "^1.2.2"
     strip-ansi "^6.0.1"
     style-loader "^2.0.0"
     style-to-object "^0.4.1"
     terser-webpack-plugin "^5.3.9"
+    tiny-invariant "^1.3.3"
     tmp "^0.2.1"
     "true-case-path" "^2.2.1"
     type-of "^2.0.1"
@@ -7577,7 +7547,7 @@ gatsby@5.16.1:
     xstate "^4.38.0"
     yaml-loader "^0.8.0"
   optionalDependencies:
-    gatsby-sharp "^1.16.0"
+    gatsby-sharp "^1.16.1"
 
 gensync@^1.0.0-beta.2:
   version "1.0.0-beta.2"
@@ -7639,11 +7609,6 @@ get-stream@^6.0.0, get-stream@^6.0.1:
   version "6.0.1"
   resolved "https://registry.npmjs.org/get-stream/-/get-stream-6.0.1.tgz"
   integrity sha512-ts6Wi+2j3jQjqi70w5AlN8DFnkSwC+MqmxEzdEALB2qXZYV3X/b1CTfgPLGJNMeAWxdPfU8FO1ms3NUfaHCPYg==
-
-get-stream@^8.0.1:
-  version "8.0.1"
-  resolved "https://registry.npmjs.org/get-stream/-/get-stream-8.0.1.tgz"
-  integrity sha512-VaUJspBffn/LMCJVoMvSAdmscJyS1auj5Zulnn5UoYcY531UWmdwhRWkcGKnGU93m5HSXP9LP2usOryrBtQowA==
 
 get-symbol-description@^1.1.0:
   version "1.1.0"
@@ -8260,11 +8225,6 @@ human-signals@^2.1.0:
   resolved "https://registry.npmjs.org/human-signals/-/human-signals-2.1.0.tgz"
   integrity sha512-B4FFZ6q/T2jhhksgkbEW3HBvWIfDW85snkQgawt07S7J5QXTk6BkNV+0yAeZrM5QpMAdYlocGoljn0sJ/WQkFw==
 
-human-signals@^5.0.0:
-  version "5.0.0"
-  resolved "https://registry.npmjs.org/human-signals/-/human-signals-5.0.0.tgz"
-  integrity sha512-AXcZb6vzzrFAUE61HnN4mpLqd/cSIwNQjtNWR0euPm6y0iqx3G4gOXaIDdtdDwZmhwe82LA6+zinmW4UBWVePQ==
-
 iconv-lite@0.4.24, iconv-lite@^0.4.24, iconv-lite@^0.4.4:
   version "0.4.24"
   resolved "https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz"
@@ -8566,11 +8526,6 @@ is-docker@^2.0.0, is-docker@^2.1.1:
   resolved "https://registry.npmjs.org/is-docker/-/is-docker-2.2.1.tgz"
   integrity sha512-F+i2BKsFrH66iaUFc0woD8sLy8getkwTwtOBjvs56Cx4CgJDeKQeqfz8wAYiSb8JOprWhHH5p77PbmYCvvUuXQ==
 
-is-docker@^3.0.0:
-  version "3.0.0"
-  resolved "https://registry.npmjs.org/is-docker/-/is-docker-3.0.0.tgz"
-  integrity sha512-eljcgEDlEns/7AXFosB5K/2nCM4P7FQPkGc/DWLy5rmFEWvZayGrik1d9/QIY5nJ4f9YsVvBkA6kJpHn9rISdQ==
-
 is-extendable@^0.1.0:
   version "0.1.1"
   resolved "https://registry.npmjs.org/is-extendable/-/is-extendable-0.1.1.tgz"
@@ -8638,13 +8593,6 @@ is-hexadecimal@^2.0.0:
   version "2.0.1"
   resolved "https://registry.npmjs.org/is-hexadecimal/-/is-hexadecimal-2.0.1.tgz"
   integrity sha512-DgZQp241c8oO6cA1SbTEWiXeoxV42vlcJxgH+B3hi1AiqqKruZR3ZGF8In3fj4+/y/7rHvlOZLZtgJ/4ttYGZg==
-
-is-inside-container@^1.0.0:
-  version "1.0.0"
-  resolved "https://registry.npmjs.org/is-inside-container/-/is-inside-container-1.0.0.tgz"
-  integrity sha512-KIYLCCJghfHZxqjYBE7rEy0OBuTd5xCHS7tHVgvCLkx7StIoaxwNW3hCALgEUjFfeRk+MG/Qxmp/vtETEF3tRA==
-  dependencies:
-    is-docker "^3.0.0"
 
 is-installed-globally@~0.4.0:
   version "0.4.0"
@@ -8786,11 +8734,6 @@ is-stream@^2.0.0:
   resolved "https://registry.npmjs.org/is-stream/-/is-stream-2.0.1.tgz"
   integrity sha512-hFoiJiTl63nn+kstHGBtewWSKnQLpyb155KHheA1l39uvtO9nWIop1p3udqPcUd/xbF1VLMO4n7OI6p7RbngDg==
 
-is-stream@^3.0.0:
-  version "3.0.0"
-  resolved "https://registry.npmjs.org/is-stream/-/is-stream-3.0.0.tgz"
-  integrity sha512-LnQR4bZ9IADDRSkvpqMGvt/tEJWclzklNgSw48V5EAaAeDd6qGvN8ei6k5p0tvxSR171VmGyHuTiAOfxAbr8kA==
-
 is-string@^1.0.7, is-string@^1.1.1:
   version "1.1.1"
   resolved "https://registry.npmjs.org/is-string/-/is-string-1.1.1.tgz"
@@ -8877,20 +8820,6 @@ is-wsl@^2.1.1, is-wsl@^2.2.0:
   integrity sha512-fKzAra0rGJUUBwGBgNkHZuToZcn+TtXHpeCgmkMJMMYx1sQDYaCSyjJBSCa2nH1DGm7s3n1oBnohoVTBaN7Lww==
   dependencies:
     is-docker "^2.0.0"
-
-is-wsl@^3.1.0:
-  version "3.1.1"
-  resolved "https://registry.npmjs.org/is-wsl/-/is-wsl-3.1.1.tgz"
-  integrity sha512-e6rvdUCiQCAuumZslxRJWR/Doq4VpPR82kqclvcS0efgt430SlGIk05vdCN58+VrzgtIcfNODjozVielycD4Sw==
-  dependencies:
-    is-inside-container "^1.0.0"
-
-is64bit@^2.0.0:
-  version "2.0.0"
-  resolved "https://registry.npmjs.org/is64bit/-/is64bit-2.0.0.tgz"
-  integrity sha512-jv+8jaWCl0g2lSBkNSVXdzfBA0npK1HGC2KtWM9FumFRoGS94g3NbCCLVnCYHLjp4GrW2KZeeSTMo5ddtznmGw==
-  dependencies:
-    system-architecture "^0.1.0"
 
 isarray@^2.0.5:
   version "2.0.5"
@@ -9601,11 +9530,6 @@ lines-and-columns@^1.1.6:
   version "1.2.4"
   resolved "https://registry.npmjs.org/lines-and-columns/-/lines-and-columns-1.2.4.tgz"
   integrity sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==
-
-linkfs@^2.1.0:
-  version "2.1.0"
-  resolved "https://registry.npmjs.org/linkfs/-/linkfs-2.1.0.tgz"
-  integrity sha512-kmsGcmpvjStZ0ATjuHycBujtNnXiZR28BTivEu0gAMDTT7GEyodcK6zSRtu6xsrdorrPZEIN380x7BD7xEYkew==
 
 listr2@^9.0.5:
   version "9.0.5"
@@ -10910,11 +10834,6 @@ mimic-fn@^2.1.0:
   resolved "https://registry.npmjs.org/mimic-fn/-/mimic-fn-2.1.0.tgz"
   integrity sha512-OqbOk5oEQeAZ8WXWydlu9HJjz9WVdEIvamMCcXmuqUYjTknH/sqsWvhQ3vgwKFRR1HpjvNBKQ37nbJgYzGqGcg==
 
-mimic-fn@^4.0.0:
-  version "4.0.0"
-  resolved "https://registry.npmjs.org/mimic-fn/-/mimic-fn-4.0.0.tgz"
-  integrity sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==
-
 mimic-function@^5.0.0:
   version "5.0.1"
   resolved "https://registry.npmjs.org/mimic-function/-/mimic-function-5.0.1.tgz"
@@ -11148,12 +11067,12 @@ node-gyp-build-optional-packages@5.2.2:
   dependencies:
     detect-libc "^2.0.1"
 
-node-html-parser@^5.4.2:
-  version "5.4.2"
-  resolved "https://registry.npmjs.org/node-html-parser/-/node-html-parser-5.4.2.tgz"
-  integrity sha512-RaBPP3+51hPne/OolXxcz89iYvQvKOydaqoePpOgXcrOKZhjVIzmpKZz+Hd/RBO2/zN2q6CNJhQzucVz+u3Jyw==
+node-html-parser@^7.1.0:
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/node-html-parser/-/node-html-parser-7.1.0.tgz#48e83bd705dd8b89415c00bf670aebfe267312d7"
+  integrity sha512-iJo8b2uYGT40Y8BTyy5ufL6IVbN8rbm/1QK2xffXU/1a/v3AAa0d1YAoqBNYqaS4R/HajkWIpIfdE6KcyFh1AQ==
   dependencies:
-    css-select "^4.2.1"
+    css-select "^5.1.0"
     he "1.2.0"
 
 node-int64@^0.4.0:
@@ -11209,13 +11128,6 @@ npm-run-path@^4.0.0, npm-run-path@^4.0.1:
   integrity sha512-S48WzZW777zhNIrn7gxOlISNAqi9ZC/uQFnRdbeIHhZhCA6UqpkOT8T1G7BvfdgP4Er8gF4sUbaS0i7QvIfCWw==
   dependencies:
     path-key "^3.0.0"
-
-npm-run-path@^5.1.0:
-  version "5.3.0"
-  resolved "https://registry.npmjs.org/npm-run-path/-/npm-run-path-5.3.0.tgz"
-  integrity sha512-ppwTtiJZq0O/ai0z7yfudtBpWIoxM8yE6nHi1X47eFR2EWORqfbu6CnPlNsjeN683eT0qG6H/Pyf9fCcvjnnnQ==
-  dependencies:
-    path-key "^4.0.0"
 
 nth-check@^2.0.0, nth-check@^2.0.1:
   version "2.1.1"
@@ -11338,13 +11250,6 @@ onetime@^5.1.0, onetime@^5.1.2:
   integrity sha512-kbpaSSGJTWdAY5KPVeMOKXSrPtr8C8C7wodJbcsd51jRnmD+GZu8Y0VoU6Dm5Z4vWr0Ig/1NKuWRKf7j5aaYSg==
   dependencies:
     mimic-fn "^2.1.0"
-
-onetime@^6.0.0:
-  version "6.0.0"
-  resolved "https://registry.npmjs.org/onetime/-/onetime-6.0.0.tgz"
-  integrity sha512-1FlR+gjXK7X+AsAHso35MnyN5KqGwJRi/31ft6x0M194ht7S+rWAvd7PHss9xSKMzE0asv1pyIHaJYq+BbacAQ==
-  dependencies:
-    mimic-fn "^4.0.0"
 
 onetime@^7.0.0:
   version "7.0.0"
@@ -11583,11 +11488,6 @@ path-key@^3.0.0, path-key@^3.1.0:
   version "3.1.1"
   resolved "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz"
   integrity sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==
-
-path-key@^4.0.0:
-  version "4.0.0"
-  resolved "https://registry.npmjs.org/path-key/-/path-key-4.0.0.tgz"
-  integrity sha512-haREypq7xkM7ErfgIyA0z+Bj4AGKlMSdlQE2jvJo6huWD1EdkKYV+G/T4nq0YEF2vgTT8kqMFKo1uHn950r4SQ==
 
 path-parse@^1.0.7:
   version "1.0.7"
@@ -12957,7 +12857,7 @@ semver@^6.0.0, semver@^6.3.1:
   resolved "https://registry.yarnpkg.com/semver/-/semver-6.3.2.tgz#f50413fbe5a686c6379385b2e8789b61c124a3c7"
   integrity sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==
 
-semver@^7.2.1, semver@^7.3.2, semver@^7.3.4, semver@^7.3.5, semver@^7.3.7, semver@^7.5.3, semver@^7.5.4, semver@^7.7.2, semver@^7.8.5:
+semver@^7.2.1, semver@^7.3.2, semver@^7.3.4, semver@^7.3.5, semver@^7.3.7, semver@^7.5.3, semver@^7.5.4, semver@^7.7.2, semver@^7.8.6:
   version "7.8.6"
   resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
   integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
@@ -13235,9 +13135,9 @@ socket.io-adapter@~2.5.2:
     debug "~4.4.1"
     ws "~8.21.0"
 
-socket.io-client@^4.8.1:
+socket.io-client@^4.8.3:
   version "4.8.4"
-  resolved "https://registry.npmjs.org/socket.io-client/-/socket.io-client-4.8.4.tgz"
+  resolved "https://registry.yarnpkg.com/socket.io-client/-/socket.io-client-4.8.4.tgz#98865b4b55abe0658f4bff5ca3ed583fbd0fc945"
   integrity sha512-7wjKAvVXYOJsbmUgkWbnhPD4bFpkqrUR0++XOjpGFmqDqsqV1CI93VTraeExLxpjxEqrWgFoSRZu1ihjLWfkAA==
   dependencies:
     "@socket.io/component-emitter" "~3.1.0"
@@ -13253,9 +13153,9 @@ socket.io-parser@~4.2.4:
     "@socket.io/component-emitter" "~3.1.0"
     debug "~4.4.1"
 
-socket.io@^4.8.1:
+socket.io@^4.8.3:
   version "4.8.4"
-  resolved "https://registry.npmjs.org/socket.io/-/socket.io-4.8.4.tgz"
+  resolved "https://registry.yarnpkg.com/socket.io/-/socket.io-4.8.4.tgz#24bbb030792ce328ec3b73578b0dd8e63db7bbb7"
   integrity sha512-9ZV9zg8vN8hO3Y25DhR7nUkJ1VDnBhq5O/JrXhFT9s6+F0gqytSASTHVfCFc2mJXaTfARroErplXlzFWwETZqQ==
   dependencies:
     accepts "~1.3.4"
@@ -13654,11 +13554,6 @@ strip-final-newline@^2.0.0:
   resolved "https://registry.npmjs.org/strip-final-newline/-/strip-final-newline-2.0.0.tgz"
   integrity sha512-BrpvfNAE3dcvq7ll3xVumzjKjZQ5tI1sEUIKr3Uoks0XUl45St3FlatVqef9prk4jRDzhW6WZg+3bk93y6pLjA==
 
-strip-final-newline@^3.0.0:
-  version "3.0.0"
-  resolved "https://registry.npmjs.org/strip-final-newline/-/strip-final-newline-3.0.0.tgz"
-  integrity sha512-dOESqjYr96iWYylGObzd39EuNTa5VJxyvVAEm5Jnh7KGo75V43Hk1odPQkNDyXNmUR6k+gEiDVXnjB8HJ3crXw==
-
 strip-indent@^3.0.0:
   version "3.0.0"
   resolved "https://registry.npmjs.org/strip-indent/-/strip-indent-3.0.0.tgz"
@@ -13819,11 +13714,6 @@ synckit@^0.11.8:
   dependencies:
     "@pkgr/core" "^0.3.6"
 
-system-architecture@^0.1.0:
-  version "0.1.0"
-  resolved "https://registry.npmjs.org/system-architecture/-/system-architecture-0.1.0.tgz"
-  integrity sha512-ulAk51I9UVUyJgxlv9M6lFot2WP3e7t8Kz9+IS6D4rVba1tR9kON+Ey69f+1R4Q8cd45Lod6a4IcJIxnzGc/zA==
-
 systeminformation@^5.33.16:
   version "5.33.23"
   resolved "https://registry.yarnpkg.com/systeminformation/-/systeminformation-5.33.23.tgz#380ac88050d9ea23ea04d29d4d7ec651bcee9466"
@@ -13963,6 +13853,16 @@ timers-ext@^0.1.7:
     es5-ext "^0.10.64"
     next-tick "^1.1.0"
 
+tiny-invariant@^1.3.3:
+  version "1.3.3"
+  resolved "https://registry.yarnpkg.com/tiny-invariant/-/tiny-invariant-1.3.3.tgz#46680b7a873a0d5d10005995eb90a70d74d60127"
+  integrity sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg==
+
+tinyclip@^0.1.12:
+  version "0.1.15"
+  resolved "https://registry.yarnpkg.com/tinyclip/-/tinyclip-0.1.15.tgz#db35eaa2bd5fe627b3ef2ea38d8b0407f2bc2def"
+  integrity sha512-uo33abH+Ays0xYaDysoBt494Hb3hsEczMpcC0MwFl773pazORx4fmvKhclhR1wonUbB6vvpRsvVMwnhfqeMc+A==
+
 title-case@^3.0.3:
   version "3.0.3"
   resolved "https://registry.npmjs.org/title-case/-/title-case-3.0.3.tgz"
@@ -14060,10 +13960,10 @@ trough@^2.0.0:
   resolved "https://registry.npmjs.org/true-case-path/-/true-case-path-2.2.1.tgz"
   integrity sha512-0z3j8R7MCjy10kc/g+qg7Ln3alJTodw9aDuVWZa3uiWqfuBMKeAeP2ocWcxoyM3D73yz3Jt/Pu4qPr4wHSdB/Q==
 
-ts-jest@^29.4.15:
-  version "29.4.15"
-  resolved "https://registry.npmjs.org/ts-jest/-/ts-jest-29.4.15.tgz"
-  integrity sha512-s2qmEUYFRqbjz1wv0EmccNPVOb45HOFpFuhzQJLKShYVisuTbCFPIIAIV2EuK5rIxb4BejLDbH7dnBZfYjybUQ==
+ts-jest@^29.4.16:
+  version "29.4.16"
+  resolved "https://registry.yarnpkg.com/ts-jest/-/ts-jest-29.4.16.tgz#c0d7c500e7fa510c3ab63fb818f366ad371144da"
+  integrity sha512-OM82MasLcfCN4M01q/rD2FbkWsRcgtJ3k+02XMCggAaSN6Mdv4Fz17T/ti3J8XMljoZBlxWQ8bUVNrDZDoCsWQ==
   dependencies:
     bs-logger "^0.2.6"
     fast-json-stable-stringify "^2.1.0"
@@ -14071,7 +13971,7 @@ ts-jest@^29.4.15:
     json5 "^2.2.3"
     lodash.memoize "^4.1.2"
     make-error "^1.3.6"
-    semver "^7.8.5"
+    semver "^7.8.6"
     type-fest "^4.41.0"
     yargs-parser "^21.1.1"
 
